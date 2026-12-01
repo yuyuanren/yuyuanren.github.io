@@ -2,19 +2,20 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: yuyuanren
-author: yuyuanren
-first_name: yuyuanren
-middle_name:
-last_name:
-contact_note:
-description: yuyuanren 的个人主页，可从这里访问我的 GitHub 资料和公开代码仓库。
+title: blank # the website title (if blank, full name will be used instead)
+first_name: You
+middle_name: R.
+last_name: Name
+contact_note: >
+  You can even add a little note about which of these is the best way to reach you.
+description: > # the ">" symbol means to ignore newlines until "footer_text:"
+  An al-folio academic homepage template with example publications, projects, teaching materials, and blog posts.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
+  al-folio template preview &middot; Sample content. Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: yuyuanren, GitHub, 个人主页
-lang: zh-CN
+keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
@@ -233,24 +234,7 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  # Keep the starter examples in source for future editing.
   - _pages/about_einstein.md
-  - _pages/blog.md
-  - _pages/books.md
-  - _pages/cv.md
-  - _pages/dropdown.md
-  - _pages/news.md
-  - _pages/plugins.md
-  - _pages/profiles.md
-  - _pages/projects.md
-  - _pages/publications.md
-  - _pages/repositories.md
-  - _pages/teaching.md
-  - _books/
-  - _news/
-  - _posts/
-  - _projects/
-  - _teachings/
   - test/
   - purgecss.config.js
   - README.md
