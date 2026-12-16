@@ -1,0 +1,58 @@
+# Only records explicitly marked as published appear in the bibliography.
+- id: silicon-carbide
+  status: published
+  title:
+    zh: 基于多光束干涉校正傅里叶分析模型的碳化硅外延层厚度精密测量
+    en: Research on precise measurement of silicon carbide epitaxial layer thickness based on multibeam interference-corrected Fourier analysis model
+  doi: 10.1117/12.3116334
+  authors: [Yuyuan Ren, Shuyu Chen, Yifan Du]
+  venue: Proceedings of SPIE · OIOE 2026
+  year: 2026
+  volume: 14235
+  article: 142353X
+  booktitle: Third International Conference on Optoelectronic Information and Optical Engineering (OIOE 2026)
+  result:
+    zh: 红外反射光谱中的干涉条纹包含外延层厚度信息，但多次反射会改变条纹的形状。我负责数学建模，将多光束干涉校正与傅里叶分析结合，从光谱中估计碳化硅外延层的厚度。
+    en: Interference fringes in infrared reflectance spectra encode the thickness of the epitaxial layer, but repeated reflections distort their shape. I developed the mathematical model combining a multibeam interference correction with Fourier analysis to estimate the thickness of silicon carbide layers.
+- id: lottery
+  status: draft
+  title:
+    zh: 买方何时可以替换公开随机机制？
+    en: When Can a Buyer Replace a Public Lottery?
+  topic:
+    zh: 决策分析
+    en: Decision analysis
+  summary:
+    zh: 供应商只能报告一个比特时，改变双方共用的随机规则，能否保住买方原有的最低节省额？
+    en: With only one bit to report, when can a supplier switch the shared randomization rule without reducing the buyer’s guaranteed savings?
+  result:
+    zh: 在价格相同的条件下，替换方案能在所有市场中维持原有保障，当且仅当新机制的结果可以分组，使每组概率恰好等于原机制的相应概率。对原机制只有两种结果、诊断费在 0 到 1 之间的情形，若目标概率无法实现，最接近它的上下两个可行概率就决定了所需的最低设备折扣。
+    en: At equal prices, guaranteed savings are preserved in every market if and only if grouping the replacement outcomes reproduces the incumbent probabilities. For a binary incumbent and diagnosis fees between zero and one, if the target probability is unattainable, its nearest attainable neighbors on either side determine the minimum equipment discount.
+- id: certification
+  status: draft
+  title:
+    zh: 整单认证能让买方多承诺多少固定费用？费率与扣减约束下的经验转移
+    en: What does whole-order certification add to a fixed fee? Experience transfer under rate and deduction constraints
+  topic:
+    zh: 生产与采购
+    en: Production and procurement
+  summary:
+    zh: 试生产经验能在多大程度上转移到正式生产尚不确定。研究比较了签约时与整单认证后，买方能安全承诺的固定费用上限。
+    en: When the transfer of experience from a trial to production is uncertain, how much can a buyer safely commit at signing and after certification?
+  result:
+    zh: 在支付函数可取任意凸函数时，采购量区间的两个端点决定固定费用上限的最大增幅。但审批一份具体合同时，只看端点可能会误判。若费率有上限且可连续调整，比较底价和相邻两档扣减额各自对应的一份报价，就能找到最大增幅。
+    en: With unrestricted convex payments, the two volume limits determine the largest possible increase in the fee ceiling. Checking just those limits can still lead to a wrong decision on a specific contract. With a capped, continuously adjustable rate, the buyer can maximize the increase by comparing the floor with one quote at each of two adjacent deduction levels.
+- id: disclosure
+  status: draft
+  title:
+    zh: 向抽样方披露一个比特的代价
+    en: The Cost of Revealing One Bit to the Sampling Source
+  topic:
+    zh: 统计检验
+    en: Statistical testing
+  summary:
+    zh: 如果抽样方能根据早期反馈改变后续抽样分布，提前透露一个比特的信息会让检验多需要多少次观测？
+    en: When the sampling source can adapt to early feedback, how many extra observations does a test need if one bit is disclosed sooner?
+  result:
+    zh: 在一个误报率为 5%、检验功效为 90% 的构造例子中，将同一个问题从第 100 次观测提前到第 99 次，所需的最少观测次数从 100 增至 114。研究还比较了短报告与披露全部早期观测的效果。固定检验水平时，有限信道上的最坏功效差对确定性 b 比特报告为 2⁻ᵇ 量级。若报告随机生成且评估方不收到副本，这一差距缩小至 2⁻²ᵇ 量级。
+    en: In a constructed example at a 5% false-positive rate and 90% power, moving the same question from observation 100 to observation 99 raises the minimum sample size from 100 to 114. At a fixed interior test size, the worst-case power gap over finite channels between a short report and full disclosure scales as 2⁻ᵇ for a deterministic b-bit report. It drops to order 2⁻²ᵇ for a randomized report when the evaluator receives no copy.

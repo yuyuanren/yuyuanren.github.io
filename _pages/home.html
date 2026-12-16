@@ -1,0 +1,225 @@
+---
+layout: none
+permalink: /
+---
+
+{% assign profile = site.data.academic %} {% assign papers = site.data.research %} {% assign published = papers | where: 'status', 'published' %} {%
+assign assets = '/assets/profile/' | relative_url %}
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ site.title }} · 学术主页</title>
+    <meta name="author" content="{{ site.author }}" />
+    <meta
+      name="description"
+      content="{{ site.description }}"
+      data-en="Yuyuan Ren, undergraduate at Southern University of Science and Technology. Financial statistics, time series modeling and decision analysis."
+    />
+    <meta name="keywords" content="{{ site.keywords }}" />
+    <meta property="og:title" content="{{ site.title }}" />
+    <meta property="og:description" content="{{ site.description }}" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="{{ '/' | absolute_url }}" />
+    <link rel="canonical" href="{{ '/' | absolute_url }}" />
+    <link rel="icon" type="image/svg+xml" href="{{ assets }}mark.svg" />
+    <link rel="stylesheet" href="{{ assets }}site.css" />
+    <script src="{{ assets }}site.js" defer></script>
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></symbol>
+      <symbol id="globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <ellipse cx="12" cy="12" rx="4.3" ry="9.5" />
+        <path d="M3 12h18" />
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+        <path d="m3 6 9 7 9-7" />
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.15c-3.21.7-3.89-1.35-3.89-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.14c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"
+        />
+      </symbol>
+    </svg>
+    {% capture arrow %}<svg class="icon" aria-hidden="true"><use href="#arrow"></use></svg>{% endcapture %} {% capture chevron %}<svg
+      class="icon"
+      aria-hidden="true"
+    >
+      <use href="#chevron"></use></svg
+    >{% endcapture %}
+    <a class="skip" href="#about"><span class="zh">跳至正文</span><span class="en">Skip to content</span></a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#about"><img src="{{ assets }}mark.svg" width="56" height="46" alt="Yuyuan Ren" /></a>
+        <nav aria-label="主导航" data-en-label="Main navigation">
+          <a href="#about" aria-current="location"><span class="zh">个人简介</span><span class="en">About</span></a>
+          <a href="#publications"><span class="zh">研究论文</span><span class="en">Research</span></a>
+          <a href="#projects"><span class="zh">项目</span><span class="en">Projects</span></a>
+          <a href="#awards"><span class="zh">荣誉奖项</span><span class="en">Awards</span></a>
+        </nav>
+        <button class="language" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#globe"></use></svg>
+          <span class="zh" lang="en">English</span><span class="en" lang="zh-CN">中文</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="about" class="hero">
+        <img class="skyline" src="{{ assets }}shenzhen.webp" alt="" width="1774" height="887" fetchpriority="high" />
+        <div class="wrap intro">
+          <div class="identity">
+            <div class="location">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="2.7" />
+              </svg>
+              <span class="zh">中国 · 深圳</span><span class="en">Shenzhen, China</span>
+            </div>
+            <h1>
+              <span class="name-cn" lang="zh-CN">{{ profile.name.zh }}</span>
+              <span class="name-en" lang="en">{{ profile.name.en }}</span>
+            </h1>
+            <div class="affiliation">
+              <span class="zh"><strong>{{ profile.university.zh }}</strong><span class="sep">·</span>{{ profile.degree.zh }}</span>
+              <span class="en"><strong>{{ profile.university.en }}</strong><br />{{ profile.degree.en }}</span>
+            </div>
+            <p><span class="zh">{{ profile.bio.zh }}</span><span class="en">{{ profile.bio.en }}</span></p>
+            <div class="contacts">
+              <a class="action email" href="mailto:{{ site.data.socials.email }}"
+                ><svg class="icon" aria-hidden="true"><use href="#mail"></use></svg>{{ site.data.socials.email }}</a
+              >
+              <a class="action" href="https://github.com/{{ site.data.socials.github_username }}"
+                ><svg class="icon" aria-hidden="true"><use href="#github"></use></svg>GitHub {{ arrow }}</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block" id="publications">
+        <div class="section-head">
+          <h2><span class="zh">研究论文</span><span class="en">Research papers</span></h2>
+          <div class="filters" role="group" aria-label="按论文状态筛选" data-en-label="Filter by publication status" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">
+              <span class="zh">全部</span><span class="en">All</span> <b>{{ papers.size }}</b>
+            </button>
+            <button type="button" data-filter="published" aria-pressed="false">
+              <span class="zh">已发表</span><span class="en">Published</span> <b>{{ published.size }}</b>
+            </button>
+            <button type="button" data-filter="draft" aria-pressed="false">
+              <span class="zh">撰写中</span><span class="en">In preparation</span> <b>{{ papers.size | minus: published.size }}</b>
+            </button>
+          </div>
+        </div>
+        <div class="papers">
+          {% for paper in papers %}
+          <article id="{{ paper.id }}" class="paper" data-status="{{ paper.status }}">
+            <div class="meta">
+              {% if paper.status == 'published' %}
+              <span class="status">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5Z M14 3v5h5 M9 12h6 M9 16h5" /></svg>
+                <span class="zh">已发表</span><span class="en">Published</span>
+              </span>
+              {% else %}
+              <span class="status">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m4 16 12-12a2.83 2.83 0 0 1 4 4L8 20l-5 1Z M14 6l4 4" /></svg>
+                <span class="zh">撰写中</span><span class="en">In preparation</span>
+              </span>
+              {% endif %}
+            </div>
+            <div class="paper-info">
+              <h3 id="title-{{ paper.id }}"><span class="zh">{{ paper.title.zh }}</span><span class="en">{{ paper.title.en }}</span></h3>
+              {% if paper.status == 'published' %}
+              <p class="authors">
+                {% for name in paper.authors %} {% if name == site.author %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% unless
+                forloop.last %}, {% endunless %} {% endfor %}
+                <span class="venue">{{ paper.venue }}</span>
+              </p>
+              {% else %}
+              <div class="topic"><span class="zh">{{ paper.topic.zh }}</span><span class="en">{{ paper.topic.en }}</span></div>
+              <p><span class="zh">{{ paper.summary.zh }}</span><span class="en">{{ paper.summary.en }}</span></p>
+              {% endif %}
+              <div class="paper-actions">
+                <button type="button" hidden aria-expanded="true" aria-controls="detail-{{ paper.id }}" aria-describedby="title-{{ paper.id }}">
+                  <span class="zh">{% if paper.status == 'published' %}摘要{% else %}研究进展{% endif %}</span>
+                  <span class="en">{% if paper.status == 'published' %}Summary{% else %}Findings{% endif %}</span>{{ chevron }}
+                </button>
+                {% if paper.status == 'published' %}
+                <a href="https://doi.org/{{ paper.doi }}">DOI {{ arrow }}</a>
+                <a href="{{ '/publications/ren.bib' | relative_url }}" download="Yuyuan-Ren.bib"
+                  >BibTeX <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9m-4-4 4 4 4-4M2 11v3h12v-3" /></svg
+                ></a>
+                {% endif %}
+              </div>
+              <div id="detail-{{ paper.id }}" class="detail">
+                <p class="zh" lang="en">{{ paper.title.en }}</p>
+                <p><span class="zh">{{ paper.result.zh }}</span><span class="en">{{ paper.result.en }}</span></p>
+                {% if paper.status == 'published' %}
+                <p>
+                  {{ paper.booktitle }} · Vol. {{ paper.volume }}, {{ paper.article }} · <a href="https://doi.org/{{ paper.doi }}">{{ paper.doi }}</a>
+                </p>
+                {% endif %}
+              </div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      <section class="wrap block" id="projects">
+        <div class="section-head">
+          <h2><span class="zh">个人项目</span><span class="en">Projects</span></h2>
+        </div>
+        <div class="projects">
+          {% for project in profile.projects %}
+          <article id="{{ project.id }}" class="project">
+            <img loading="lazy" src="{{ assets }}{{ project.id }}.svg" width="540" height="162" alt="" />
+            <div class="project-info">
+              <h3 id="title-{{ project.id }}"><span class="zh">{{ project.title.zh }}</span><span class="en">{{ project.title.en }}</span></h3>
+              <p><span class="zh">{{ project.summary.zh }}</span><span class="en">{{ project.summary.en }}</span></p>
+              <div class="project-footer">
+                {% for lang in profile.name %} {% assign key = lang[0] %}
+                <ul class="tags {{ key }}">
+                  {% for tag in project.tags[key] %}
+                  <li>{{ tag }}</li>
+                  {% endfor %}
+                </ul>
+                {% endfor %}
+                <button type="button" hidden aria-expanded="true" aria-controls="detail-{{ project.id }}" aria-describedby="title-{{ project.id }}">
+                  <span class="zh">项目详情</span><span class="en">Details</span>{{ chevron }}
+                </button>
+              </div>
+              <div class="detail" id="detail-{{ project.id }}">
+                {% for lang in profile.name %} {% assign key = lang[0] %} {% for point in project.details[key] %}
+                <p class="{{ key }}">{{ point }}</p>
+                {% endfor %} {% endfor %}
+              </div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      <section class="wrap block" id="awards">
+        <div class="section-head">
+          <h2><span class="zh">荣誉奖项</span><span class="en">Honors &amp; awards</span></h2>
+        </div>
+        {% for award in profile.awards %}
+        <div class="award">
+          <time>{{ award.year }}</time>
+          <h3><span class="zh">{{ award.event.zh }}</span><span class="en">{{ award.event.en }}</span></h3>
+          <span class="zh">{{ award.distinction.zh }}</span><span class="en">{{ award.distinction.en }}</span>
+        </div>
+        {% endfor %}
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>© {{ site.time | date: '%Y' }} {{ site.author }}</span>
+      <a href="#about"><span class="zh">返回顶部</span><span class="en">Back to top</span> ↑</a>
+    </footer>
+  </body>
+</html>

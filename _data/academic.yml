@@ -1,0 +1,65 @@
+# The public profile. Use zh and en for parallel text, with one entry per project or award.
+name:
+  zh: 任毓远
+  en: Yuyuan Ren
+university:
+  zh: 南方科技大学
+  en: Southern University of Science and Technology
+degree:
+  zh: 数据科学与大数据技术专业本科生
+  en: Undergraduate in Data Science and Big Data Technology
+bio:
+  zh: 我关注金融统计与金融时间序列建模。近期，我在研究信息披露对统计检验的影响，以及企业如何在不确定性下做出采购决策。
+  en: My interests lie in financial statistics and financial time series modeling. I study how disclosure affects statistical tests and how firms make procurement decisions under uncertainty.
+
+projects:
+  - id: quant
+    title:
+      zh: A 股与 ETF 量化研究系统
+      en: Quantitative Research Workbench
+    summary:
+      zh: 我把数据整理、因子检验和组合回测放进同一个本地工作台，用日频数据比较策略在不同样本区间的表现。
+      en: I built a local workbench to test factors and compare portfolio strategies across sample periods using daily Chinese A-share and ETF data.
+    details:
+      zh:
+        - 每次回测都保存策略代码、参数和输入数据版本，便于复现实验，追溯两次结果出现差异的原因。
+        - 在样本外区间检验策略，并用独立的模拟账户记录订单、成交与持仓，观察交易成本和市场规则对结果的影响。
+      en:
+        - Each backtest saves the strategy code, parameters and data version so I can reproduce a run and trace differences between experiments.
+        - I test strategies on held-out periods and track orders, fills and holdings in a separate simulation to study the effects of trading costs and market rules.
+    tags:
+      zh: [Python, 因子检验, 样本外验证]
+      en: [Python, Factor testing, Out-of-sample testing]
+  - id: go
+    title:
+      zh: 弈典 · 围棋研习室
+      en: Yidian · Go Study Studio
+    summary:
+      zh: 从棋盘上圈出一个局部棋形，查找实战中的后续走法。复盘时可以比较自己的选点、实战着法和 AI 推荐。
+      en: Select a local shape on the board to find continuations in recorded games. During review, compare your own move with the move played and the AI suggestion.
+    details:
+      zh:
+        - 支持按棋手、赛事、执色和年份查谱，也能从当前局面查找相同开局，沿不同分支打谱并保存笔记。
+        - 复盘时将失误局面收进练习题单，隐藏实战着法重新选点，再回到原谱核对或继续推演。
+      en:
+        - Filter records by player, event, color and year, or search for the same opening from the current board. Explore variations and save notes for each line.
+        - Turn mistakes into practice positions. Try a move before revealing what was played, then return to the game or explore a different continuation.
+    tags:
+      zh: [棋形检索, AI 复盘, 实战训练]
+      en: [Pattern search, AI review, Practice]
+
+awards:
+  - year: 2026
+    event:
+      zh: 美国大学生数学建模竞赛（MCM）
+      en: Mathematical Contest in Modeling (MCM)
+    distinction:
+      zh: Meritorious Winner（M 奖，B 题）
+      en: Meritorious Winner · Problem B
+  - year: 2025
+    event:
+      zh: 全国大学生数学建模竞赛
+      en: China Undergraduate Mathematical Contest in Modeling
+    distinction:
+      zh: 省级三等奖
+      en: Provincial Third Prize

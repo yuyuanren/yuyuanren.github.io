@@ -1,0 +1,17 @@
+---
+layout: none
+permalink: /publications/ren.bib
+sitemap: false
+---
+{% for paper in site.data.research %}{% if paper.status == "published" %}@inproceedings{ren{{ paper.year }}{{ paper.id }},
+  author = { {{- paper.authors | join: ' and ' -}} },
+  title = { {{- paper.title.en -}} },
+  booktitle = { {{- paper.booktitle -}} },
+  publisher = {SPIE},
+  volume = { {{- paper.volume -}} },
+  pages = { {{- paper.article -}} },
+  year = { {{- paper.year -}} },
+  doi = { {{- paper.doi -}} },
+  url = {https://doi.org/{{ paper.doi }}}
+}
+{% endif %}{% endfor %}
