@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 162" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="27" patternUnits="userSpaceOnUse"><path d="M32 0H0V27" stroke="#94b2de" stroke-width=".8" opacity=".54"/></pattern>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#648dce" stop-opacity=".45"/><stop offset="1" stop-color="#648dce" stop-opacity=".01"/></linearGradient>
+  </defs>
+  <rect width="540" height="162" fill="#eff5ff"/>
+  <rect width="540" height="162" fill="url(#grid)"/>
+  <path d="M0 118Q40 142 77 104T159 101T259 71T368 58T463 42T540 41V162H0" fill="url(#shade)"/>
+  <path d="M0 118Q40 142 77 104T159 101T259 71T368 58T463 42T540 41" stroke="#6384af" stroke-width="2.2"/>
+  <g stroke="#1647a0" stroke-width="2">
+    <path d="M8 105v40m16-37v38m16-44v34m16-54v34m16-52v36m16-32v46m16-58v36m16-29v31m16-23v39m16-19v36m16-29v30m16-21v32m16-30v39m16-55v42m16-56v41m16-52v43m16-49v32m16-44v37m16-59v52m16-39v25m16-13v41m16-27v39m16-33v38m16-27v40m16-35v40m16-58v39m16-44v33m16-40v41m16-62v37m16-56v34m16-20v32m16-39v48m16-29v33m16-52v38m16-54v40"/>
+    <path stroke-width="8" d="M8 116v21m32-26v12m16-27v16m16-39v18m32-24v23m64 17v13m48-27v19m16-25v13m16-28v18m16-25v10m16-31v19m16-27v15m96 13v21m16-23v12m16-18v12m16-35v20m16-33v15m64 16v14"/>
+    <path stroke-width="8" stroke="#849ac0" d="M24 115v15m64-48v16m32-24v9m16-1v20m16-4v18m32 0v14m16-7v12m112-88v6m16 4v18m16-3v15m16-4v7m16 5v13m96-70v14m16-8v20m16-2v8m32-21v12"/>
+  </g>
+</svg>
